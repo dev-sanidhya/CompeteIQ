@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
-from pathlib import Path
+import json
 
 import pandas as pd
 
@@ -16,7 +16,7 @@ def load_dataset() -> dict[str, pd.DataFrame]:
     product_summary = pd.read_csv(PROCESSED_DIR / "product_summary.csv")
     aspect_sentiment = pd.read_csv(PROCESSED_DIR / "aspect_sentiment.csv")
     agent_insights = pd.read_csv(PROCESSED_DIR / "agent_insights.csv")
-    metadata = pd.read_json(PROCESSED_DIR / "metadata.json")
+    metadata = json.loads((PROCESSED_DIR / "metadata.json").read_text(encoding="utf-8"))
 
     return {
         "products": products,
