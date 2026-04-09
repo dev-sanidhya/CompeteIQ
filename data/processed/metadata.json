@@ -1,0 +1,10 @@
+{
+  "brands_tracked": 5,
+  "products_tracked": 50,
+  "reviews_tracked": 291,
+  "avg_sentiment": 0.3728,
+  "price_range": {
+    "min": 469.0,
+    "max": 7700.0
+  }
+}

@@ -1,0 +1,6 @@
+brand,avg_price,avg_list_price,avg_discount,avg_rating,total_review_count,products_tracked,premium_mix,value_score,sentiment_score,reviews_analyzed,positive_share,negative_share,top_praise_themes,top_complaint_themes,review_trust_signal
+American Tourister,3589.0,9558.0,62.4,4.17,0.0,10,0.1,0.7294,0.265585,60,0.5333333333333333,0.15,"purchase, best, sturdy, spacious, large","trip, damaged, disappointed, just, domestic",0.417
+Aristocrat,1976.0,9719.5,78.9,4.220000000000001,0.0,10,0.0,0.8493,0.48985333333333336,60,0.75,0.016666666666666666,"sturdy, worth, money, value, also",poor,0.333
+Safari,2778.0,13658.8,78.5,4.09,0.0,10,0.2,0.8029,0.44700833333333334,60,0.7333333333333333,0.1,"decent, enough, sturdy, overall, colour","average, durability, expensive, above, chain",0.517
+Skybags,1863.2900000000002,6033.5,62.4,4.26,0.0,10,0.0,0.8089999999999999,0.38266111111111106,54,0.6851851851851852,0.037037037037037035,"colour, it's, beautiful, worth, just","skybags, small, size",0.352
+VIP,4336.2,17801.2,74.1,4.11,0.0,10,0.3,0.7274,0.27502105263157894,57,0.5263157894736842,0.12280701754385964,"sturdy, wheels, decent, value, enough","again, once, worst, replaced, damaged",0.158
