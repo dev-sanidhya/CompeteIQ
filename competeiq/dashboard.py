@@ -439,6 +439,25 @@ def _product_drilldown_tab(frames: dict[str, pd.DataFrame], dataset: dict[str, p
         st.markdown("</div>", unsafe_allow_html=True)
 
 
+def _sidebar_downloads(frames: dict[str, pd.DataFrame]) -> None:
+    st.sidebar.divider()
+    st.sidebar.subheader("Exports")
+    st.sidebar.download_button(
+        label="Download filtered products CSV",
+        data=frames["products"].to_csv(index=False).encode("utf-8"),
+        file_name="competeiq_filtered_products.csv",
+        mime="text/csv",
+        use_container_width=True,
+    )
+    st.sidebar.download_button(
+        label="Download filtered reviews CSV",
+        data=frames["reviews"].to_csv(index=False).encode("utf-8"),
+        file_name="competeiq_filtered_reviews.csv",
+        mime="text/csv",
+        use_container_width=True,
+    )
+
+
 def run_dashboard() -> None:
     st.set_page_config(
         page_title="CompeteIQ",
@@ -487,6 +506,14 @@ def run_dashboard() -> None:
         selected_sizes,
         selected_sentiments,
     )
+    _sidebar_downloads(frames)
+
+    with st.expander("Methodology snapshot"):
+        st.write(
+            "CompeteIQ samples Amazon India search results brand-by-brand, enriches products from product pages, "
+            "extracts visible review snippets and aspect mention blocks, then computes lexical sentiment, theme summaries, "
+            "value-for-money scores, and agent-style competitive insights."
+        )
 
     tabs = st.tabs(["Overview", "Brand Comparison", "Aspect Lens", "Product Drilldown"])
     with tabs[0]:
